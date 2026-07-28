@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+workspace/20-knowledge-base/wiki/.index/
+workspace/20-knowledge-base/wiki/queries/*.md
+workspace/70-analysis/categories/
+workspace/70-analysis/shortlist/
+workspace/.claude/settings.local.json
+논문넣기/*.pdf
